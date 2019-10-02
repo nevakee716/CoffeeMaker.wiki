@@ -14,4 +14,4 @@ Click on the Redirect Edit tab 1 : Then select your evolve view where you want t
 5. Select the ObjectType which will be displayed
 
 
-<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage2.png.png" style="width:95%" />
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage2.png" style="width:95%" />
