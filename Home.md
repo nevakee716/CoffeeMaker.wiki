@@ -9,8 +9,23 @@ This layout allow you to configuring different specific that will modify the beh
 https://github.com/casewise/cpm/wiki
 
 you need to import this with automodeler :
+https://github.com/nevakee716/CoffeeMaker/raw/master/automodeler_import.xls
 
-| CW View                       | Category | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | CW Role (is on   the menu of) | CW Site (belongs   to (index)) | Display Name                  | Root Object Type |
-|-------------------------------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------|-------------------------------|------------------|
-| z_custom_layout_configuration | index    | <?xml   version="1.0" encoding="utf-16"   standalone="yes"?><cwWebDesignerTreeNodePage   node_name="z_custom_layout_configuration"   page-display-name="Custom Layout Configuration" page-title=""   page_type="index" add_search_engine="false"   customized_page="false" image_image_library="Font Awesome Icon   Library" image_image_color="themecolor"   image_image_name="fa-gears" single-page-order="0"   page_as_static="false"   static_page_allow_refresh="Disabled"><cwWebDesignerTreeNodeObjectNodeObjectType   node_name="CW Site" object-type="CW_SITE"   object-node-id="cw_site_1049562204"   sort-on-property="NAME" sort-reverse="false"   include-objects-only-if-has-associations="false"   selected-properties="NAME,"   filter-properties-and=""><cwWebDesignerTreeNodeLayout   node_name="Layout Custom Layout Configuration"   set-link-to-object="true" js-class-name="cwCoffeeMaker"   layout-name="Custom Layout Configuration" layout-id=""   display-property-scriptname="" config=""   /></cwWebDesignerTreeNodeObjectNodeObjectType></cwWebDesignerTreeNodePage> |                               | Site                           | Custom   Layout Configuration | CW_SITE          |
-|                               |          |                                                                                                                 
+it will a create an indexPage, z_custom_layout_configuration.
+
+## Usage
+
+go on the indexPage z_custom_layout_configuration inside evolve,
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/config1.png" style="width:95%" />  
+
+configure your customs in this exemple Duplicate Button, click on the tab to select and configure another custom.
+You can navigate inside evolve and see it active in your current session
+
+When you finished click on the save icon
+
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/config2.png" style="width:95%" />  
+
+The configuration is now save inside your clipboard, copy it inside evolve designer, save & deploy. The configuration will be active for your model and all other users
+
+
+                                                              
