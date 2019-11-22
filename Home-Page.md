@@ -1,6 +1,8 @@
 # Description
-This plugin will allow you to disable the my menu feature
-This plugin also allow you to display the last updated objects inside the home page
+This plugin will allow you to : 
+* disable the my menu feature
+* display the last updated objects inside the home page(be carefull if too many objectType are selected it can take time)
+* display the description of an objectPage
 
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage.png" style="width:95%" /> 
 
