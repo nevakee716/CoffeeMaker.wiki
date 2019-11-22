@@ -6,12 +6,14 @@ This plugin will allow you to duplicate an object directly from evolve, it will 
 
 # How to configure it
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/duplicate2.png" style="width:95%" /> 
+
 1. Click on the Duplicate button tab
-1. 2. Select the view where you want to apply the duplicate button (in order to use the duplicate button, the user need to be contributor, and the user must be able to edit this page without passing throw an approbation workflow)
-1. 3. Select a view to configure it
-1. 4. Select the association to create between the new object and the original object
-1. 5. Select the property to not copy during duplication
-1. 6. Select the association to not copy during duplication
+2. Select the view where you want to apply the duplicate button (in order to use the duplicate button, the user need to be contributor, and the user must be able to edit this page without passing throw an approbation workflow)
+3. Select a view to configure it
+4. Select the association to create between the new object and the original object
+5. Select the property to not copy during duplication
+6. Select the association to not copy during duplication
+
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/duplicate3.png" style="width:95%" /> 
 
 # How to use it
