@@ -1,8 +1,6 @@
 # Description
 This plugin will allow you to duplicate an object directly from evolve, it will copy all the properties, association and association properties of the object Page
 
-<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/duplicate1.png" style="width:95%" /> 
-
 
 # How to configure it
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/duplicate2.png" style="width:95%" /> 
@@ -16,8 +14,11 @@ This plugin will allow you to duplicate an object directly from evolve, it will 
 6. Select the association to not copy during duplication
 
 # How to use it
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/duplicate1.png" style="width:95%" /> 
+
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/duplicateuse1.png" style="width:95%" /> 
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/duplicateuse2.png" style="width:95%" /> 
+
 1. Click on the Duplicate Button
 2. Then a create Summary will appears which all the properties which are going to be copied inside the new objects
 3. Click Save
