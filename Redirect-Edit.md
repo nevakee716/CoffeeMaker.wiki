@@ -1,5 +1,5 @@
 ## Description
-This plugin will allow you to redirect the Evolve users to different views when they enter the edit mode.
+This feature will allow you to redirect the Evolve users to different views when they enter the edit mode.
 
 ## How to configure it
 
