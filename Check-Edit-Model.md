@@ -11,6 +11,7 @@ Automatic Property
 <img src="https://raw.githubusercontent.com/nevakee716/CoffeeMaker/master/screen/checkEditModel2.png" alt="Drawing" style="width: 95%;"/>
 
 ## How to configure it
+
 <img src="https://raw.githubusercontent.com/nevakee716/CoffeeMaker/master/screen/checkEditModelConfig.png" alt="Drawing" style="width: 95%;"/>
 
 1. Select the view to configure
