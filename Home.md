@@ -1,6 +1,6 @@
 | **Name** |  Version | **Updated by** |
 | --- | --- | --- |
-| **Layout Custom Configuration** | 1.3 | Mathias PFAUWADEL |
+| **Layout Custom Configuration** | 1.4 | Mathias PFAUWADEL |
 
 ## Description 
 This layout allow you to configuring different specific that will modify the behaviours of evolve
