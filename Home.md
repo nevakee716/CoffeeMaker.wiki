@@ -8,6 +8,7 @@ This layout allow you to configuring different specific that will modify the beh
 ## Installation
 https://github.com/casewise/cpm/wiki
 
+This layout required utils 1.8.
 you need to import this with automodeler :
 https://github.com/nevakee716/CoffeeMaker/raw/master/automodeler_import.xls
 
