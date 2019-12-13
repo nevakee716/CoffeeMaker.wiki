@@ -23,7 +23,7 @@ Check the checkbox in order to deactivate My menu (this will disable the my menu
 
 Be carefull when using this feature, currently this feature will load all the instances of the objectType you select, this can represent a huge amount of data and cause issue on your website. 
 
-2. Define a number of days, if the objects have been modified since the number of days, they will be displayed in the table. You can define one number and more separated with comma
+2. Define a number of days, if the objects have been modified since the number of days, they will be displayed in the table. You can define one number or more separated with comma
 
 3. You can display a link to an evolve page, define the url like this #/cwtype=index&cwview=index_portefeuilles_applicatifs&lang=fr if you want to stay in your website
 and define the text that will be displayed  
