@@ -7,7 +7,7 @@ This plugin will allow you to :
 * display fav
 * display role menu link
 
-<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage.png" style="width:95%" /> 
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage.jpg" style="width:95%" /> 
 
 
 # How to configure it
@@ -89,7 +89,7 @@ This will display image with link
 
 ### Alignement 
 
-<img title="copyright https://css-tricks.com/snippets/css/a-guide-to-flexbox/" src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/alignement.png" style="width:95%" /> 
+<img title="copyright https://css-tricks.com/snippets/css/a-guide-to-flexbox/" src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/alignement.jpg" style="width:95%" /> 
 
 ### Width of the Image
 
@@ -126,8 +126,8 @@ and define the text that will be displayed
 
 6. You can use the custom display string 
 
-<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage2.png" style="width:95%" />
-<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage3.png" style="width:95%" /> 
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage2.jpg" style="width:95%" />
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage3.jpg" style="width:95%" /> 
 
 ## Favorite
 
