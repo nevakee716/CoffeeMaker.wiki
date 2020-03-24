@@ -23,6 +23,8 @@ Check the checkbox in order to deactivate My menu (this will disable the my menu
 You can divide your home page into different column.
 For each columns, you need to fullfill these option
 
+<img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepageexplanation.jpg" style="width:95%" /> 
+
 ### Name
 
 Name of the column
