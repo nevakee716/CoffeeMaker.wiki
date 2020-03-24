@@ -128,3 +128,20 @@ and define the text that will be displayed
 
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage2.png" style="width:95%" />
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/homepage3.png" style="width:95%" /> 
+
+## Favorite
+
+Will display the standard favorite boxes
+
+## Roles Based Menu
+
+Will Display the standard View with are associated to a cw_roles via has on menu
+
+## Evolve View
+
+Will display the content of an indexPage
+If you use diagram, please set an height for the display
+
+## Description of an Object
+
+It will display the description of an object
