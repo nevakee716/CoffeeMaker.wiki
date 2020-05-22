@@ -1,3 +1,6 @@
+In order for this plugin to work, you need to create a evolve indexpage, z_diagram_template which contains all of your template
+
+
 <img src="https://github.com/nevakee716/CoffeeMaker/blob/master/screen/diagram.png" style="width:95%" /> 
 
 1. Highlight Configuration
