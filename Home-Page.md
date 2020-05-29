@@ -84,6 +84,9 @@ When Extentable is check, if the display is extended it will take the size his c
 
 Initial state of the display
 
+### Use Accordeon Style
+
+The display will have the style of the standard accordeon behaviour
 
 ## Links In Box
 
