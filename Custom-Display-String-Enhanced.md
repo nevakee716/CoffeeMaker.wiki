@@ -18,13 +18,19 @@ This new custom display string keep all the feature of the standard custom displ
 <?filter?HTML?>, you can define filters, if the object match the html will be display, your html can contain all custom display string tag and will activate them (<#,...)
 
 filter syntax is the following : 
+
 asset:operand:value#asset:operand:value....
+
 if you don't put any operand and value it will considered operand >, and value is 0
 
 asset can be property type scriptname and nodeID
+
 operand can be =, !=, >, <, In
+
 Value is the value of the property
+
 for lookup, you need to use the lookup id, it can obtain by pressing f12 in your navigator, and type cwAPI.mm.getProperty("objecttypescriptname","lookuppropertyscriptname").lookups
+
 if your value is date, you can {@currentDate}-5d than will represent today date minus 5 days.
 
 # Exemple
