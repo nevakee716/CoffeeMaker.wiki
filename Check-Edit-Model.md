@@ -27,6 +27,13 @@ For exemple a flow should only have one application sent and one application rec
 the syntax is the same as the custom display string, you can also use the association like this 
 <§application_20005_994692143§>
 
+You can also use : 
+- @currentIsoDate for the currentDate in ISO format.
+- @currentDate for the currentDate in local format.
+- @currentCwUserName for the current CwUser Name.
+- @currentCwUserId for the current CwUser id.
+- @currentTimeStamp for the current TimeStamp
+
 If you use a tableComplexe to create an object using an objectPage, the association node is the node of the complexe table
 Example :  
 {label} (<§application_20005_994692143§>=><§application_20006_430592262§>
